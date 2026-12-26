@@ -1,142 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="Lloyd R. Encallado - Full Stack Engineer Portfolio" />
-        <meta name="author" content="Lloyd R. Encallado" />
-        <title>Lloyd R. Encallado - Portfolio</title>
-        <!-- Favicon-->
-        <link rel="icon" type="image/x-icon" href="assets/favicon_io/favicon.ico" />
-        <!-- Custom Google font-->
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
-        <!-- Bootstrap icons-->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-        <!-- Dark developer theme -->
-        <link href="css/dark-theme.css" rel="stylesheet" />
-    </head>
-    <body class="d-flex flex-column h-100 dark-theme">
-        <main class="flex-shrink-0">
-            <!-- Navigation-->
-            <nav class="navbar navbar-expand-lg py-3">
-                <div class="container px-5">
-                    <a class="navbar-brand" href="index.html"><img src="assets/lre-logo.png" alt="Lloyd R. Encallado" class="navbar-logo" /></a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
-                            <li class="nav-item"><a class="nav-link" href="index.html">~/home</a></li>
-                            <li class="nav-item"><a class="nav-link" href="resume.html">~/resume</a></li>
-                            <li class="nav-item"><a class="nav-link" href="projects.html">~/projects</a></li>
-                            <li class="nav-item"><a class="nav-link" href="contact.html">~/contact</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </nav>
-            <!-- Header-->
-            <header class="py-5">
-                <div class="container px-5 pb-5">
-                    <div class="row gx-5 align-items-center">
-                        <div class="col-lg-5 mb-5 mb-lg-0">
-                            <!-- Header text content-->
-                            <div class="hero-intro">
-                                <div class="hero-badge">> full_stack_engineer</div>
-                                <h1 class="hero-title">Fueling Growth through <span class="highlight">Innovative Web Solutions</span></h1>
-                                <p class="hero-subtitle">Building clean, scalable, and performant applications with over a decade of engineering experience.</p>
-                                <div class="d-flex gap-3 flex-wrap">
-                                    <a class="btn btn-terminal" href="resume.html">cat resume.txt</a>
-                                    <a class="btn btn-outline-terminal" href="projects.html">ls ./projects</a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-7">
-                            <!-- Code editor -->
-                            <div class="d-flex justify-content-center">
-                                <div class="code-editor">
-                                    <div class="code-editor-titlebar">
-                                        <div class="code-editor-dot red"></div>
-                                        <div class="code-editor-dot yellow"></div>
-                                        <div class="code-editor-dot green"></div>
-                                        <span class="code-editor-filename">Developer.php</span>
-                                    </div>
-                                    <div class="code-editor-body">
-                                        <span class="line"><span class="line-number">1</span><span class="s-tag">&lt;?php</span></span>
-                                        <span class="line"><span class="line-number">2</span></span>
-                                        <span class="line"><span class="line-number">3</span><span class="s-keyword">namespace</span> <span class="s-class">App\Models</span><span class="s-plain">;</span></span>
-                                        <span class="line"><span class="line-number">4</span></span>
-                                        <span class="line"><span class="line-number">5</span><span class="s-keyword">class</span> <span class="s-class">Developer</span> <span class="s-keyword">extends</span> <span class="s-class">Engineer</span></span>
-                                        <span class="line"><span class="line-number">6</span><span class="s-plain">{</span></span>
-                                        <span class="line"><span class="line-number">7</span>    <span class="s-keyword">public</span> <span class="s-variable">$name</span>    <span class="s-operator">=</span> <span class="s-string">'Lloyd R. Encallado'</span><span class="s-plain">;</span></span>
-                                        <span class="line"><span class="line-number">8</span>    <span class="s-keyword">public</span> <span class="s-variable">$title</span>   <span class="s-operator">=</span> <span class="s-string">'Full Stack Engineer'</span><span class="s-plain">;</span></span>
-                                        <span class="line"><span class="line-number">9</span>    <span class="s-keyword">public</span> <span class="s-variable">$exp</span>     <span class="s-operator">=</span> <span class="s-string">'10+ years'</span><span class="s-plain">;</span></span>
-                                        <span class="line"><span class="line-number">10</span></span>
-                                        <span class="line"><span class="line-number">11</span>    <span class="s-keyword">public</span> <span class="s-keyword">function</span> <span class="s-function">skills</span><span class="s-plain">(): </span><span class="s-class">array</span></span>
-                                        <span class="line"><span class="line-number">12</span>    <span class="s-plain">{</span></span>
-                                        <span class="line"><span class="line-number">13</span>        <span class="s-keyword">return</span> <span class="s-plain">[</span></span>
-                                        <span class="line"><span class="line-number">14</span>            <span class="s-string">'PHP'</span><span class="s-plain">,</span> <span class="s-string">'Laravel'</span><span class="s-plain">,</span> <span class="s-string">'JavaScript'</span><span class="s-plain">,</span></span>
-                                        <span class="line"><span class="line-number">15</span>            <span class="s-string">'Vue.js'</span><span class="s-plain">,</span> <span class="s-string">'Inertia'</span><span class="s-plain">,</span> <span class="s-string">'MySQL'</span><span class="s-plain">,</span></span>
-                                        <span class="line"><span class="line-number">16</span>            <span class="s-string">'REST APIs'</span><span class="s-plain">,</span> <span class="s-string">'DevOps'</span><span class="s-plain">,</span> <span class="s-string">'Integration'</span><span class="s-plain">,</span></span>
-                                        <span class="line"><span class="line-number">17</span>        <span class="s-plain">];</span></span>
-                                        <span class="line"><span class="line-number">18</span>    <span class="s-plain">}</span></span>
-                                        <span class="line"><span class="line-number">19</span></span>
-                                        <span class="line"><span class="line-number">20</span>    <span class="s-keyword">public</span> <span class="s-keyword">function</span> <span class="s-function">motto</span><span class="s-plain">(): </span><span class="s-class">string</span></span>
-                                        <span class="line"><span class="line-number">21</span>    <span class="s-plain">{</span></span>
-                                        <span class="line"><span class="line-number">22</span>        <span class="s-keyword">return</span> <span class="s-string">'Code. Build. Ship. Repeat.'</span><span class="s-plain">;</span></span>
-                                        <span class="line"><span class="line-number">23</span>    <span class="s-plain">}</span></span>
-                                        <span class="line"><span class="line-number">24</span><span class="s-plain">}</span><span class="cursor"></span></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </header>
-            <!-- About Section-->
-            <section class="about-section py-5">
-                <div class="container px-5">
-                    <div class="row gx-5 justify-content-center">
-                        <div class="col-xxl-8">
-                            <div class="text-center my-5">
-                                <div class="profile-circle">
-                                    <img src="assets/profile-1.png" alt="Lloyd R. Encallado" />
-                                </div>
-                                <h2 class="display-5 fw-bolder about-title"><span class="highlight">About Me</span></h2>
-                                <p class="about-text mt-3">With a solid background as a Software Engineer, I bring over a decade of expertise in web development and a versatile skill set encompassing mobile and desktop development.</p>
-                                <div class="d-flex justify-content-center fs-2 gap-4 mt-4">
-                                    <a class="social-link" href="mailto:lloydencallado@gmail.com" target="_blank"><i class="bi bi-envelope-fill"></i></a>
-                                    <a class="social-link" href="https://www.linkedin.com/in/lloyd-encallado-b257777a/" target="_blank"><i class="bi bi-linkedin"></i></a>
-                                    <a class="social-link" href="https://github.com/lrencallado" target="_blank"><i class="bi bi-github"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </main>
-        <!-- Footer-->
-        <footer class="py-4 mt-auto">
-            <div class="container px-5">
-                <div class="row align-items-center justify-content-between flex-column flex-sm-row">
-                    <div class="text-center"><div class="small m-0">Copyright &copy; Lloyd R. Encallado 2026</div></div>
-                </div>
-            </div>
-        </footer>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lloyd R. Encallado, senior full stack engineer. Web applications, integrations and e-commerce.">
+<meta name="author" content="Lloyd R. Encallado">
+<title>Lloyd R. Encallado - Portfolio</title>
+<link rel="icon" href="assets/favicon_io/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&amp;family=Geist+Mono:wght@500&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div style="background:#F3F6F5;color:#0C1A21;font-family:'Geist',Arial,sans-serif;font-size:16px;line-height:1.5">
 
-        <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-SK6X893VXS"></script>
-        <script>
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
+<div style="background:#0B1317;color:#E6EEEC">
+<header class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:24px;padding-bottom:24px">
+<a href="index.html" class="logo" aria-label="LRE Software Publishing"><svg width="72" height="72" viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" rx="20" fill="#F2F7F5"/><g fill="#0B4F58"><rect x="24" y="22" width="12" height="52" rx="2"/><rect x="34" y="22" width="30" height="12" rx="2"/><rect x="34" y="62" width="38" height="12" rx="2"/></g><rect x="34" y="42" width="22" height="12" rx="2" fill="#C2410C"/></svg><span><b>LRE</b><small>SOFTWARE PUBLISHING</small></span></a>
+<nav class="nav" aria-label="Main" style="display:flex;flex-wrap:wrap;gap:32px">
+<a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</nav>
+</header>
+<div class="wrap" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:48px;padding-top:40px">
+<div style="flex:1 1 520px;display:flex;flex-direction:column;gap:24px;align-self:center;padding-bottom:64px">
+<p class="label" style="color:#6FD3C9">SENIOR FULL STACK ENGINEER</p>
+<h1>I build and ship web software.</h1>
+<p style="font-size:20px;color:#9BAFB5;max-width:560px">I'm Lloyd R. Encallado. For over 10 years I've built applications, integrations and e-commerce, and the servers behind them. I also publish my own products, including Sali.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<a href="#contact" style="background:#C2410C;color:#FFFFFF;font-weight:600;padding:12px 24px;border-radius:8px">Start a project</a>
+<a href="#projects" style="color:#E6EEEC;font-weight:600;padding:11px 24px;border-radius:8px;border:1px solid #9BAFB5">See my work</a>
+</div>
+</div>
+<img src="assets/site/profile.jpg" alt="Lloyd R. Encallado" style="display:block;width:360px;max-width:100%;margin:0 auto 64px;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px">
+</div>
+</div>
 
-            gtag('config', 'G-SK6X893VXS');
-        </script>
-    </body>
+<div style="background:#FFFFFF;border-bottom:1px solid #CBD6D3">
+<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;padding-top:32px;padding-bottom:32px">
+<div><p style="font-size:48px;line-height:1.1;font-weight:700;color:#0B4F58">10+</p><p>Years in web development</p></div>
+<div><p style="font-size:48px;line-height:1.1;font-weight:700;color:#0B4F58">20+</p><p>Projects built</p></div>
+<div><p style="font-size:48px;line-height:1.1;font-weight:700;color:#0B4F58">2</p><p>Current consulting roles: SmartCharts and Warhead</p></div>
+</div>
+</div>
+
+<main>
+<section id="projects" class="wrap sec">
+<p class="label">SELECTED WORK</p>
+<h2 class="h2">12 of the 20+ projects I've built</h2>
+<div style="display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
+<article class="card">
+<img class="shot" loading="lazy" width="1280" height="684" src="assets/site/sali.jpg" alt="Sali registration page builder, simplified">
+<p class="label">MY PRODUCT</p>
+<h3 style="font-size:28px">Sali, event management platform</h3>
+<p>Event registration and check-in software for event agencies, with branded RSVP pages, ticket selling and offline QR check-in.</p>
+<p class="stack">Laravel · Inertia.js · Vue.js · MySQL · Laravel Cloud · PayMongo · PayPal</p>
+<a href="https://sali.com.ph" style="font-weight:600">Visit sali.com.ph</a>
+</article>
+<article class="card">
+<img class="shot" loading="lazy" width="1280" height="684" src="assets/site/eduflow.jpg" alt="Eduflow dashboard with demo school data">
+<p class="label">SCHOOL MANAGEMENT</p>
+<h3 style="font-size:28px">Eduflow</h3>
+<p>A cloud-based system for Philippine K-12 schools: enrollment, grades, attendance, tuition payments and reports.</p>
+<p class="stack">Laravel · Inertia.js · Vue.js · MySQL · Laravel Cloud · PayMongo · Xendit</p>
+<a href="https://eduflow.school" style="font-weight:600">Visit eduflow.school</a>
+</article>
+<article class="card"><img class="shot" loading="lazy" width="1280" height="684" src="assets/site/warhead.jpg" alt="Warhead website builder home page"><p class="label">CURRENT ROLE</p>
+<h3 style="font-size:28px">Warhead</h3><p>A browser-based platform with a visual theme builder, CMS, e-commerce and Adobe Creative Cloud integration.</p><p class="stack">PHP · Zend Framework v1 · MySQL · Linux</p></article>
+</div>
+<div class="grid">
+<article class="card"><div class="shot noshot">Confidential project. Image not available.</div><h3>Subscription management tool</h3><p>SmartCharts. Product, invoice, subscription and customer management with several payment gateways.</p><p class="stack">Laravel · Livewire · Alpine.js · MySQL</p></article>
+<article class="card"><div class="shot noshot">Confidential project. Image not available.</div><h3>Marketing sales system</h3><p>SmartCharts. Phone sales processed in a web app, connected to Salesforce and payment gateways.</p><p class="stack">Laravel · Vue.js · MySQL · AWS · Linux</p></article>
+<article class="card"><img class="shot" loading="lazy" width="1280" height="684" src="assets/site/mwi.jpg" alt="Megaworld International raffle promo page"><h3>KKK raffle promo</h3><p>Megaworld International. A promotional site for real estate buyers and sellers.</p><p class="stack">Laravel · Vue.js · Inertia.js · MySQL · Google Cloud</p></article>
+<article class="card"><img class="shot" loading="lazy" width="1280" height="684" src="assets/site/docsoncall.jpg" alt="Docsoncall landing page"><h3>Docsoncall</h3><p>Online video consultation for health professionals and patients.</p><p class="stack">Laravel · Vue.js · MySQL · AWS · Twilio</p></article>
+<article class="card"><img class="shot" loading="lazy" width="1280" height="684" src="assets/site/equalwrites.jpg" alt="Equalwrites landing page"><h3>Equalwrites</h3><p>Scores a page on gender-inclusive content and suggests alternatives to biased terms.</p><p class="stack">CodeIgniter · Python · JavaScript · MySQL</p></article>
+<article class="card"><img class="shot" loading="lazy" width="1280" height="684" src="assets/site/swakto.jpg" alt="Swakto Panalo registration form"><h3>Swakto Panalo</h3><p>City Savings Bank. A promotional website with SMS through Movider.</p><p class="stack">Laravel · Vue.js · Inertia.js · MySQL · Google Cloud</p></article>
+<article class="card"><img class="shot" loading="lazy" width="1280" height="684" src="assets/site/serene.jpg" alt="Serene hotel website home page"><h3>Serene Hotels</h3><p>A hotel and restaurant booking site.</p><p class="stack">WordPress</p></article>
+<article class="card"><img class="shot" loading="lazy" width="1280" height="684" src="assets/site/familymart.jpg" alt="FamilyMart PH contact page"><h3>FamilyMart PH</h3><p>A content-managed website for FamilyMart PH.</p><p class="stack">CodeIgniter · JavaScript · MySQL</p></article>
+<article class="card"><img class="shot" loading="lazy" width="1280" height="684" src="assets/site/amihan.jpg" alt="Amihan corporate website home page"><h3>Amihan</h3><p>A corporate website.</p><p class="stack">WordPress · JavaScript · MySQL</p></article>
+</div>
+</section>
+
+<div style="background:#FFFFFF;border-top:1px solid #CBD6D3;border-bottom:1px solid #CBD6D3">
+<section id="skills" class="wrap sec">
+<p class="label">SKILLS</p>
+<h2 class="h2">What I work with</h2>
+<div style="display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">
+<div><h3 style="font-size:20px;margin-bottom:8px">Languages and frameworks</h3><p style="color:#4B5E66">PHP, Laravel, CodeIgniter, JavaScript, Vue.js, Nuxt.js, React, Inertia.js, Livewire, Alpine.js, Jetstream, Python, HTML, CSS, Tailwind</p></div>
+<div><h3 style="font-size:20px;margin-bottom:8px">Payments and integrations</h3><p style="color:#4B5E66">Stripe, Chargebee, PayPal, PayMongo, Xendit, Apple Pay, Google Pay, Salesforce, HubSpot, SendinBlue, SMTP</p></div>
+<div><h3 style="font-size:20px;margin-bottom:8px">Data and infrastructure</h3><p style="color:#4B5E66">MySQL, PostgreSQL, Redis, AWS, Google Cloud, Laravel Cloud, Linux, Cloudflare</p></div>
+<div><h3 style="font-size:20px;margin-bottom:8px">Tools</h3><p style="color:#4B5E66">GitHub, GitLab, Bitbucket, WordPress</p></div>
+</div>
+</section>
+</div>
+
+<section id="experience" class="wrap sec">
+<p class="label">EXPERIENCE</p>
+<h2 class="h2">Where I've worked</h2>
+<div>
+<div class="job"><p class="when">2020 to present</p><div><h3>Senior full stack engineer, SmartCharts</h3><p>London. Payment portal, Chargebee subscription engine and e-learning platform.</p></div></div>
+<div class="job"><p class="when">Oct 2023 to present</p><div><h3>Senior full stack engineer, Warhead</h3><p>Platform maintenance, a support REST API and payment gateway integrations.</p></div></div>
+<div class="job"><p class="when">2022 to 2023</p><div><h3>PHP developer, Microsourcing Philippines</h3><p>E-commerce features and Google Analytics tracking.</p></div></div>
+<div class="job"><p class="when">2020</p><div><h3>Local webmaster, ASUS Philippines</h3><p>Web platform operations and marketing initiatives.</p></div></div>
+<div class="job"><p class="when">2019 to 2020</p><div><h3>Lead software engineer, Amp Lab</h3><p>Led teams delivering internal and client applications.</p></div></div>
+<div class="job"><p class="when">2018 to 2019</p><div><h3>Software developer (freelance), Amplify</h3><p>QR registration, mini games and event apps for SM MOA, Nestle and Coca-Cola.</p></div></div>
+<div class="job"><p class="when">2016 to 2018</p><div><h3>Software developer, Infinite Ideas</h3><p>Event web applications and corporate websites.</p></div></div>
+<div class="job"><p class="when">2012 to 2013, 2015 to 2016</p><div><h3>Junior programmer, Creznaj System Solutions</h3><p>Application development with project managers and senior developers.</p></div></div>
+</div>
+<p style="color:#4B5E66">BS Information Technology, Lyceum of the Philippines University, 2021 to 2022<br>BS Computer Science, Jose Rizal University, 2008 to 2011</p>
+</section>
+</main>
+
+<div style="background:#0B1317;color:#E6EEEC">
+<section id="contact" class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;padding-top:80px;padding-bottom:80px">
+<div style="flex:1 1 400px;display:flex;flex-direction:column;gap:16px">
+<p class="label" style="color:#6FD3C9">CONTACT</p>
+<h2 class="h2">Tell me what you need built.</h2>
+<a href="mailto:lloydencallado@gmail.com" style="color:#6FD3C9">lloydencallado@gmail.com</a>
+<a href="tel:+639989824088" style="color:#6FD3C9">+63 998 982 4088</a>
+<a href="https://github.com/lrencallado" style="color:#6FD3C9">github.com/lrencallado</a>
+<a href="https://linkedin.com/in/lloyd-encallado-b257777a" style="color:#6FD3C9">LinkedIn</a>
+</div>
+<div style="flex:1 1 440px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px">
+<p style="color:#9BAFB5">Email me what you need built, your timeline and your budget. I'll reply from my own inbox.</p>
+<a href="mailto:lloydencallado@gmail.com?subject=Project%20enquiry" style="background:#6FD3C9;color:#0B1317;font-weight:600;text-decoration:none;border-radius:8px;padding:12px 24px;min-height:48px;display:inline-flex;align-items:center">Email me</a>
+</div>
+</section>
+<footer class="wrap" style="padding-bottom:32px;color:#9BAFB5;font-size:14px">© 2026 Lloyd Rez Encallado Software Publishing Services</footer>
+</div>
+
+</div>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SK6X893VXS"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-SK6X893VXS');
+</script>
+</body>
 </html>
